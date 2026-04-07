@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ahimsa Fashions - Premium Clothing Store
 
 A premium, modern, responsive fashion storefront built with **React + Vite + Tailwind CSS + Framer Motion**.
@@ -49,3 +50,7 @@ This project is deployment-ready for Vercel.
 
 - **Brand:** Ahimsa Fashions
 - **Location:** Namakkal, Tamil Nadu
+=======
+# British-Boutique
+Premium fashion website for British Boutique (React + Tailwind)
+>>>>>>> 5a22da2acea791f489478994c71866235d1488ce
